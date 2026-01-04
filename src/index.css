@@ -1,0 +1,8 @@
+@import "tailwindcss";
+*{
+    font-family: cursive;
+}
+
+body::-webkit-scrollbar{
+    display: none;   
+}
