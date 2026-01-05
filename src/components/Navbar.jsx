@@ -7,9 +7,9 @@ const Navbar = () => {
                 Weather app
             </div>
             <div className='flex flex-center gap-10 '>
-                <a href="">Home</a>
-                <a href="">About</a>
-                <a href="">Conatact</a>
+                <div className='cursor-pointer'>Home</div>
+                <div className='cursor-pointer'>About</div>
+                <div className='cursor-pointer'>Conatact</div>
             </div>
             
         </div>
